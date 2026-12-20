@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="description" content="Flux Five Arcade by AMIR — five mini-games and a solo arcade challenge.">
+<title>Flux Five • AMIR Arcade</title>
+<link rel="icon" href="amir.svg"><link rel="stylesheet" href="style.css">
+</head>
+<body><main>
+<header><img src="amir.svg" alt="AMIR"><span class="event-link"><b>Cloud9 × JetBrains: Sky's the Limit Hackathon 2026</b><small>2026/2027 · Event Mini Game · <bdi id="note"></bdi></small></span><button id="lang" lang="ar" aria-label="العربية">العربية</button></header>
+<div id="app"></div><footer><img src="amir.svg" alt="AMIR"><small id="privacy"></small></footer></main>
+<dialog id="pauseView"><h2 id="pausedTitle"></h2><button class="hot" id="resume"></button> <button id="leave"></button></dialog>
+<aside class="score-dock" id="score-dock" hidden><button id="score-open"></button><span id="score-status" role="status"></span></aside>
+<dialog id="score-dialog" aria-labelledby="score-title">
+ <form id="score-form">
+  <h2 id="score-title"></h2><p id="score-value"></p><p id="score-privacy"></p>
+  <label><span id="score-name-label"></span><input name="player" maxlength="40" autocomplete="off"></label>
+  <label><span id="score-age-label"></span><input name="age" type="number" min="1" max="120" step="1" inputmode="numeric" autocomplete="off"></label>
+  <label><span id="score-country-label"></span><select name="country"></select><img id="score-flag" class="country-flag" alt="" hidden></label>
+  <p id="score-error" role="alert"></p>
+  <div class="actions"><button class="hot" id="score-save" type="submit"></button><button id="score-cancel" type="button"></button></div>
+ </form>
+</dialog>
+<script src="core.js"></script><script src="art.js"></script><script src="cards.js"></script><script src="game.js"></script>
+</body></html>
